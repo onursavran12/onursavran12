@@ -8,7 +8,7 @@ I am a technical professional focused on building scalable, reliable, and automa
 ### 🧰 Languages and Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,nginx,ansible,awx,terraform,azure,aws,gcp,elasticsearch,prometheus,grafana,zabbix,redis,rabbitmq,powershell," />
+    <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,nginx,ansible,terraform,azure,aws,gcp,elasticsearch,prometheus,grafana,redis,rabbitmq," />
   </a>
 </p>
 
